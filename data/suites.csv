@@ -1,4 +1,4 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","1885","Validate availability for the given shipping postcode","","2026-12-22","passed","2026-12-22","","Lifely POC","",""
-"","18075","Validate PDP with API data","","2026-12-22","broken","2026-12-22","","Lifely POC","",""
-"","90352","Validate availability for all shipping postcodes","","2026-12-22","passed","2026-12-22","","Lifely POC","",""
+"","1911","Validate availability for the given shipping postcode","","2026-12-23","passed","2026-12-23","","Lifely POC","",""
+"","95722","Validate availability for all shipping postcodes","","2026-12-23","passed","2026-12-23","","Lifely POC","",""
+"","19959","Validate PDP with API data","","2026-12-23","broken","2026-12-23","","Lifely POC","",""
